@@ -1,0 +1,7 @@
+{
+  "name": "Stay - Hotel Reservation & Intranet System",
+  "description": "A comprehensive hotel reservation platform featuring a customer-facing booking engine and a professional intranet for managing complex accommodation agreements and hotel contracts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
