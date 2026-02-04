@@ -1,0 +1,1 @@
+// Ce fichier est supprimé. La logique est dans le dossier /server en TypeScript.
